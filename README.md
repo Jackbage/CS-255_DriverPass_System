@@ -1,4 +1,4 @@
-# React Native Fingerprint Scanner
+# Tier3
 
 # Looking for Maintainers
 
@@ -9,8 +9,8 @@ If you would like to propose a PR we can merge it though, it needs your effort t
 
 
 [![React Native Version](https://img.shields.io/badge/react--native-latest-blue.svg?style=flat-square)](http://facebook.github.io/react-native/releases)
-[![Version](https://img.shields.io/npm/v/react-native-fingerprint-scanner.svg)](https://www.npmjs.com/package/react-native-fingerprint-scanner)
-[![NPM](https://img.shields.io/npm/dm/react-native-fingerprint-scanner.svg)](https://www.npmjs.com/package/react-native-fingerprint-scanner)
+[![Version](https://img.shields.io/npm/v/Tier3.svg)](https://www.npmjs.com/package/Tier3)
+[![NPM](https://img.shields.io/npm/dm/Tier3.svg)](https://www.npmjs.com/package/Tier3)
 
 React Native Fingerprint Scanner is a [React Native](http://facebook.github.io/react-native/) library for authenticating users with Fingerprint (TouchID).
 
@@ -28,8 +28,8 @@ The usage of the TouchID is based on a framework, named **Local Authentication**
 It provides a **Default View** that prompts the user to place a finger to the iPhone’s button for scanning.
 
 <div>
-<img src="https://github.com/hieuvp/react-native-fingerprint-scanner/raw/master/screenshots/ios-availability.png" height="600">
-<img src="https://github.com/hieuvp/react-native-fingerprint-scanner/raw/master/screenshots/ios-authentication.gif" height="600">
+<img src="https://github.com/hieuvp/Tier3/raw/master/screenshots/ios-availability.png" height="600">
+<img src="https://github.com/hieuvp/Tier3/raw/master/screenshots/ios-authentication.gif" height="600">
 </div>
 
 ### Android Version
@@ -42,18 +42,18 @@ Using an expandable Android Fingerprint API library, which combines [Samsung](ht
 Samsung and MeiZu's Fingerprint SDK supports most devices which system versions less than Android 6.0.
 
 <div>
-<img src="https://github.com/hieuvp/react-native-fingerprint-scanner/raw/master/screenshots/android-availability.png" height="600">
-<img src="https://github.com/hieuvp/react-native-fingerprint-scanner/raw/master/screenshots/android-authentication.gif" height="600">
+<img src="https://github.com/hieuvp/Tier3/raw/master/screenshots/android-availability.png" height="600">
+<img src="https://github.com/hieuvp/Tier3/raw/master/screenshots/android-authentication.gif" height="600">
 </div>
 
 ## Installation
 
 ```sh
-$ npm install react-native-fingerprint-scanner --save
+$ npm install Tier3 --save
 ```
 or
 ```sh
-$ yarn add react-native-fingerprint-scanner
+$ yarn add Tier3
 ```
 
 ### Automatic Configuration
@@ -64,7 +64,7 @@ $ cd ios && pod install
 
 For RN < 0.60, use react-native link to add the library to your project:
 ```sh
-$ react-native link react-native-fingerprint-scanner
+$ react-native link Tier3
 ```
 
 ### Manual Configuration
@@ -72,7 +72,7 @@ $ react-native link react-native-fingerprint-scanner
 #### iOS
 
 1. In XCode, in the project navigator, right click `Libraries` ➜ `Add Files to [your project's name]`
-2. Go to `node_modules` ➜ `react-native-fingerprint-scanner` and add `ReactNativeFingerprintScanner.xcodeproj`
+2. Go to `node_modules` ➜ `Tier3` and add `ReactNativeFingerprintScanner.xcodeproj`
 3. In XCode, in the project navigator, select your project. Add `libReactNativeFingerprintScanner.a` to your project's `Build Phases` ➜ `Link Binary With Libraries`
 4. Run your project (`Cmd+R`)
 
@@ -83,12 +83,12 @@ $ react-native link react-native-fingerprint-scanner
   - Add `new ReactNativeFingerprintScannerPackage()` to the list returned by the `getPackages()` method
 2. Append the following lines to `android/settings.gradle`:
   	```
-  	include ':react-native-fingerprint-scanner'
-  	project(':react-native-fingerprint-scanner').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-fingerprint-scanner/android')
+  	include ':Tier3'
+  	project(':Tier3').projectDir = new File(rootProject.projectDir, '../node_modules/Tier3/android')
   	```
 3. Insert the following lines inside the dependencies block in `android/app/build.gradle`:
   	```
-    implementation project(':react-native-fingerprint-scanner')
+    implementation project(':Tier3')
   	```
 
 ### App Permissions
@@ -151,21 +151,21 @@ In your `Info.plist`:
 
 ## Compatibility
 
-* For Gradle < 3 you MUST install react-native-fingerprint-scanner at version <= 2.5.0
-* For RN >= 0.57 and/or Gradle >= 3 you MUST install react-native-fingerprint-scanner at version >= 2.6.0
-* For RN >= 0.60 you MUST install react-native-fingerprint-scanner at version >= 3.0.0
+* For Gradle < 3 you MUST install Tier3 at version <= 2.5.0
+* For RN >= 0.57 and/or Gradle >= 3 you MUST install Tier3 at version >= 2.6.0
+* For RN >= 0.60 you MUST install Tier3 at version >= 3.0.0
 * For Android native Face Unlock, MUST use >= 4.0.0
 
 ## Example
 
-[Example Source Code](https://github.com/hieuvp/react-native-fingerprint-scanner/tree/master/examples)
+[Example Source Code](https://github.com/hieuvp/Tier3/tree/master/examples)
 
 **iOS Implementation**
 ```javascript
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
 import { AlertIOS } from 'react-native';
-import FingerprintScanner from 'react-native-fingerprint-scanner';
+import FingerprintScanner from 'Tier3';
 
 class FingerprintPopup extends Component {
 
@@ -209,7 +209,7 @@ import {
   Platform,
 } from 'react-native';
 
-import FingerprintScanner from 'react-native-fingerprint-scanner';
+import FingerprintScanner from 'Tier3';
 import styles from './FingerprintPopup.component.styles';
 import ShakingText from './ShakingText.component';
 
