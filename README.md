@@ -1,4 +1,4 @@
-# StudentAI
+# rekwest
 
 # Looking for Maintainers
 
