@@ -1,4 +1,4 @@
-# rekwest
+# palm
 
 # Looking for Maintainers
 
