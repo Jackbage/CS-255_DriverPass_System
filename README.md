@@ -1,4 +1,4 @@
-# ExampleXUnitTest
+# StudentAI
 
 # Looking for Maintainers
 
